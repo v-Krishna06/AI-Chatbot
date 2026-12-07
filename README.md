@@ -1,171 +1,79 @@
-# Vikie — Conversational AI System
+# 🧠 AI Engineering — From LLMs to Multi-Agent Systems
 
-Vikie is a Python-based conversational AI application powered by Large Language Models (LLMs). It integrates the Groq API with the GPT-OSS-20B model to generate real-time responses and maintain context across multiple interactions.
+A hands-on AI Engineering project exploring Large Language Models, RAG, AI agents, persistent memory, workflow orchestration, and multi-agent systems using Python and modern AI frameworks.
 
-The project focuses on implementing core LLM application concepts, including response streaming, tokenization, context management, conversation summarization, and API usage tracking.
+## 🚀 Modules Covered
 
-## Overview
+1. **CHATBOT:** Streaming chatbot using Groq API, tokenization, context management, summarization, and cost estimation.
+2. **CLASSIFIER:** LLM-based sentiment analysis and zero-shot classification using Hugging Face Transformers.
+3. **EMBEDDINGS:** Text embeddings, cosine similarity, and semantic search using Sentence Transformers.
+4. **RAG:** PDF-based question answering using chunking, embeddings, ChromaDB, and source citations.
+5. **AGENT:** Tool-calling AI agents using LangChain, Tavily web search, and custom tools.
+6. **STRUCTURED:** Structured LLM outputs using Pydantic and JSON Schema.
+7. **MEMORY:** Persistent agent memory using LangGraph checkpointers and PostgreSQL.
+8. **MIDDLEWARE:** Agent behavior customization and automatic conversation summarization.
+9. **LANGGRAPH:** Stateful AI workflows, conditional routing, and write-review-revise loops.
+10. **MULTI-AGENT:** Collaborative AI agents using the supervisor pattern and task delegation.
 
-Unlike a basic request-response chatbot, Vikie maintains conversational context and manages message history to support more meaningful multi-turn interactions.
+## 🛠️ Tech Stack
 
-The application also incorporates token usage monitoring and automatic conversation summarization to manage the context window efficiently.
+**Languages:** Python
 
-## Core Capabilities
+**Frameworks:** LangChain, LangGraph
 
-**1. LLM Integration**
+**LLM:** Groq API, GPT-OSS-20B
 
-Integrates the GPT-OSS-20B language model through Groq's OpenAI-compatible API.
+**AI/ML:** Hugging Face Transformers, Sentence Transformers
 
-**2. Streaming Response Generation**
+**Database:** ChromaDB, PostgreSQL
 
-Implements streaming to display model-generated responses incrementally rather than waiting for the entire response.
+**Other Tools:** Pydantic, Tavily, OpenAI SDK, Tiktoken, Git, GitHub
 
-**3. Conversation Context Management**
-
-Maintains conversation history by storing user and assistant messages, allowing the model to reference previous interactions.
-
-**4. Automatic Conversation Summarization**
-
-Summarizes earlier conversation messages to reduce context usage while retaining important information.
-
-**5. Tokenization and Usage Tracking**
-
-Uses Hugging Face Transformers for tokenization and tracks input, output, and total token consumption.
-
-**6. API Cost Estimation**
-
-Calculates estimated API usage costs based on recorded token consumption.
-
-## Technology Stack
-
-| Component | Technology |
-|---|---|
-| Programming Language | Python |
-| LLM | GPT-OSS-20B |
-| LLM Provider | Groq API |
-| LLM Integration | OpenAI Python SDK |
-| Tokenization | Hugging Face Transformers |
-| Environment Management | Python-dotenv |
-| Token Utilities | Tiktoken |
-
-## Architecture
-
-```text
-          User Input
-              |
-              v
-       Input Tokenization
-              |
-              v
-      Prompt Validation
-              |
-              v
-      Conversation Manager
-              |
-              v
-         Groq API
-              |
-              v
-         GPT-OSS-20B
-              |
-              v
-      Streaming Response
-              |
-              v
-     Conversation History
-              |
-              v
-     Context Summarization
-              |
-              v
-       Usage & Cost Report
-```
-
-## Project Structure
-
-```text
-AI-Chatbot/
-|
-|-- chat_bot.py
-|-- requirements.txt
-|-- Pipfile
-|-- Pipfile.lock
-|-- .gitignore
-|-- README.md
-```
-
-## Getting Started
-
-### 1. Clone the repository
+## ⚙️ Getting Started
 
 ```bash
 git clone https://github.com/v-Krishna06/AI-Chatbot.git
 cd AI-Chatbot
-```
 
-### 2. Create a virtual environment
-
-```bash
 python -m venv .venv
-```
-
-Activate on Windows:
-
-```bash
 .venv\Scripts\activate
-```
 
-### 3. Install dependencies
-
-```bash
 pip install -r requirements.txt
 ```
 
-### 4. Configure environment variables
+Create a `.env` file and configure the required API keys and database URL.
 
-Create a `.env` file in the project root:
-
-```env
-GROQ_API_KEY=your_groq_api_key
-```
-
-Obtain an API key from [Groq Console](https://console.groq.com/).
-
-### 5. Execute the application
+Run individual modules:
 
 ```bash
 python chat_bot.py
+python sentiment_analysis.py
+python embedding.py
+python rag.py
+python agent.py
+python pydantic_validation.py
+python checkpointers.py
+python graph.py
+python multi_agent.py
 ```
 
-## Key Learning Outcomes
+## 🎯 Key Learnings
 
-This project provided practical experience with:
-
-- Integrating and interacting with Large Language Models.
-- Understanding tokenization and token budgets.
-- Implementing real-time LLM response streaming.
-- Managing conversational context and message history.
-- Building automatic conversation summarization workflows.
-- Monitoring API consumption and estimating inference costs.
-- Managing API credentials through environment variables.
-
-## Future Scope
-
-- Persistent memory across application sessions.
+- LLM integration, tokenization, and context management.
+- Semantic search, embeddings, and vector databases.
 - Retrieval-Augmented Generation (RAG).
-- Document-based question answering.
-- Multi-model support.
-- Web-based conversational interface.
+- AI agents and tool calling.
+- Structured outputs and data validation.
+- Persistent memory and PostgreSQL integration.
+- Stateful workflows and multi-agent orchestration.
 
-## Author
+## 👨‍💻 Author
 
 **Krishna Kumar Verma**
 
 B.Tech Biotechnology | AI Engineering & Software Development
 
-- GitHub: [v-Krishna06](https://github.com/v-Krishna06)
-- LinkedIn: [Krishna Verma](https://www.linkedin.com/in/krishna-verma-54b008367/)
+- [GitHub](https://github.com/v-Krishna06)
+- [LinkedIn](https://www.linkedin.com/in/krishna-verma-54b008367/)
 
----
-
-*This project is part of my journey into AI Engineering, exploring the practical foundations of building applications powered by Large Language Models.*
+*Exploring the foundations of AI Engineering, from LLM applications to intelligent autonomous systems.*
