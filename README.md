@@ -1,8 +1,8 @@
-# 🧠 AI Engineering — From LLMs to Multi-Agent Systems
+#  AI Engineering — From LLMs to Multi-Agent Systems
 
 A hands-on AI Engineering project exploring Large Language Models, RAG, AI agents, persistent memory, workflow orchestration, and multi-agent systems using Python and modern AI frameworks.
 
-## 🚀 Modules Covered
+##  Modules Covered
 
 1. **CHATBOT:** Streaming chatbot using Groq API, tokenization, context management, summarization, and cost estimation.
 2. **CLASSIFIER:** LLM-based sentiment analysis and zero-shot classification using Hugging Face Transformers.
@@ -57,7 +57,7 @@ python graph.py
 python multi_agent.py
 ```
 
-## 🎯 Key Learnings
+##  Key Learnings
 
 - LLM integration, tokenization, and context management.
 - Semantic search, embeddings, and vector databases.
@@ -67,7 +67,7 @@ python multi_agent.py
 - Persistent memory and PostgreSQL integration.
 - Stateful workflows and multi-agent orchestration.
 
-## 👨‍💻 Author
+##  Author
 
 **Krishna Kumar Verma**
 
