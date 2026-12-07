@@ -71,7 +71,7 @@ python multi_agent.py
 
 **Krishna Kumar Verma**
 
-B.Tech Biotechnology | AI Engineering & Software Development
+B.Tech | AI Engineering & Software Development
 
 - [GitHub](https://github.com/v-Krishna06)
 - [LinkedIn](https://www.linkedin.com/in/krishna-verma-54b008367/)
