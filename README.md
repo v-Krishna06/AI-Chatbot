@@ -15,7 +15,7 @@ A hands-on AI Engineering project exploring Large Language Models, RAG, AI agent
 9. **LANGGRAPH:** Stateful AI workflows, conditional routing, and write-review-revise loops.
 10. **MULTI-AGENT:** Collaborative AI agents using the supervisor pattern and task delegation.
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 **Languages:** Python
 
@@ -29,7 +29,7 @@ A hands-on AI Engineering project exploring Large Language Models, RAG, AI agent
 
 **Other Tools:** Pydantic, Tavily, OpenAI SDK, Tiktoken, Git, GitHub
 
-## ⚙️ Getting Started
+##  Getting Started
 
 ```bash
 git clone https://github.com/v-Krishna06/AI-Chatbot.git
